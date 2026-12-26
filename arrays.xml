@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sort_options">
+        <item>Relevance</item>
+        <item>Upload Date</item>
+        <item>View Count</item>
+        <item>Rating</item>
+    </string-array>
+
+    <string-array name="date_filter_options">
+        <item>Any Time</item>
+        <item>Last 24 Hours</item>
+        <item>Last 7 Days</item>
+        <item>Last 30 Days</item>
+        <item>Last Year</item>
+    </string-array>
+
+    <string-array name="duration_filter_options">
+        <item>Any Duration</item>
+        <item>Short (&lt; 4 min)</item>
+        <item>Medium (4-20 min)</item>
+        <item>Long (&gt; 20 min)</item>
+    </string-array>
+</resources>
